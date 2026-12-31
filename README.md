@@ -1,16 +1,45 @@
-## Hi there 👋
+Hi, I'm Vasudevan 👋
 
-<!--
-**VasudevanSk/VasudevanSk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer | Python | Backend Development | REST APIs | AI/ML
 
-Here are some ideas to get you started:
+Computer Science graduate passionate about building scalable backend applications, intelligent systems, and practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science and Engineering
+- 💻 Interested in Backend Engineering, Python Development and AI/ML
+- 🔭 Working on full-stack applications and AI-powered projects
+- 🧠 Exploring Data Structures, Algorithms, System Design and Cloud Technologies
+- 🤝 Interested in collaborating on meaningful software projects
+
+🛠️ Technical Skills
+
+Languages: Python, Java, JavaScript, SQL
+
+Backend: Django, Flask, FastAPI, REST APIs
+
+Databases: PostgreSQL, MySQL, MongoDB, SQLite
+
+Tools: Git, GitHub, Docker, Postman, Swagger, JIRA, WireMock
+
+AI/ML: Pandas, NumPy, Scikit-learn, LangChain, LangGraph
+
+🚀 Featured Projects
+
+- AI-Driven Mobile Usage Analytics – Mobile usage and user behaviour analytics using data science and machine learning.
+- AI Procurement Agent – AI-powered procurement assistance for construction-related workflows.
+- Google Drive Clone – Full-stack file management application.
+- Sri Sathya Sweets ERP – Business-oriented inventory and management application.
+
+💼 Experience
+
+- Full Stack Developer Intern – V H Global Technologies
+- Data Science Intern – L&T
+
+ 📫 Connect With Me
+
+- Portfolio: https://vasudevansk.github.io/Portfolio/
+- LinkedIn: https://www.linkedin.com/in/s-k-vasudevan-783714267/
+- GitHub: https://github.com/VasudevanSk
+- LeetCode: https://leetcode.com/u/vasudevan_sk/
+
+
+Building, learning and improving one project at a time.
